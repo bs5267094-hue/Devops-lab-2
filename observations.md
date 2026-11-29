@@ -38,4 +38,4 @@
 ## Q7 - Continuous deployment
 - The Jenkins user needed docker group membership and a copy of the kubeconfig (with cert paths rewritten into /var/lib/jenkins) - `minikube ip` is not available to the jenkins user, so the pipeline reads the node IP through kubectl instead.
 - First CD run failed only at the final health check (the minikube profile issue above); build/push/deploy had already succeeded - fixed in commit `fix CD health check...`.
-- A push to `main` is picked up by Poll SCM (H/5) and automatically: builds image `abhinaaav/devops-lab2-app:2.1.<build#>` -> pushes to Docker Hub -> `kubectl set image` -> `rollout status` -> health check. The cluster serves the new version without any manual step.
+- A push to `main` is picked up by Poll SCM (H/5) and automatically: builds image `Balvinder singh/devops-lab2-app:2.1.<build#>` -> pushes to Docker Hub -> `kubectl set image` -> `rollout status` -> health check. The cluster serves the new version without any manual step.
