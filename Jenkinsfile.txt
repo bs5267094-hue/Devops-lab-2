@@ -4,7 +4,7 @@ pipeline {
     agent any
 
     environment {
-        HUB_IMAGE = 'abhinaaav/devops-lab2-app'
+        HUB_IMAGE = 'Balvinder singh/devops-lab2-app'
         VERSION = "2.1.${BUILD_NUMBER}"
     }
 
